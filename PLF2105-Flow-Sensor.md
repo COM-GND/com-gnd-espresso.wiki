@@ -19,23 +19,24 @@ This is a known limitation with flow sensing and the common solution is to add a
 
 There are some existing dampers designed for Ulka pumps (e.g. [one made for Quick Mill machines](https://www.chriscoffee.com/products/pulsor-for-qm67). However, these are designed to be attached to the outflow of the pump and make the installation very complicated. 
 
-There is another type of damper call a "discharge tube", uses simple tubes and flow restrictors (such as this one [recommended](https://www.chriscoffee.com/products/pulsor-for-qm67)). The advantage being that this can be installed inline with the flow sensor. [This page](https://www.masterflex.com/tech-article/reducing-pulsation) offers some guidance to the construction.
+There is another type of damper call a "discharge tube" that uses a simple tube and flow restrictor arrangement (such as this one [recommended](https://www.chriscoffee.com/products/pulsor-for-qm67)). The advantage being that this can be installed inline with the flow sensor. [This page](https://www.masterflex.com/tech-article/reducing-pulsation) also offers some guidance to the construction.
 
 A length of soft silicone tube between the sensor and the pump will act as a simple damper. Combining it with a flow restrictor will help ensure that the max rate of the sensor is not exceeded. 
 
-**Flow Restrictors**
-Max flow is .7L/min or about .15G/min
+If that does not sufficiently reduce the pulsation, and simple damper reservoir made from a Bulb dropper will be tested as well. 
 
+**Flow Restrictors**
+- Note: Sensor max flow is .7L/min or about .15G/min
 - Fixed: https://www.mcmaster.com/2258N35-2258N23/
 - Variable: https://www.mcmaster.com/2897N11/
 
-**Discharge Tubing**
+**Soft, food-grade silicone-tube for use as "discharge tubing"**
 - https://www.mcmaster.com/3038K17-3038K172/
 
-**Dampener Vessel**
+**Bulb Dropper for use as a damper vessel**
 - https://www.mcmaster.com/catalog/128/1900
 
-**Tee Connector**
+**Tee Connector to connect Bulb Dropper**
 - https://www.mcmaster.com/53055K172/
 
 
