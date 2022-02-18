@@ -1,6 +1,6 @@
 ## Overview
 
-The [Posifa PLF2105](https://posifatech.com/PLF2000/) is a liquid flow meter designed for rates of 50 to 700 ml/min.
+The [Posifa PLF2105](https://posifatech.com/PLF2000/) is a low-cost liquid flow meter designed for rates of 50 to 700 ml/min.
 
 ### Specs
 - Use with 1/4" ID tubing
