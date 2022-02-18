@@ -6,10 +6,11 @@ The [Posifa PLF2105](https://posifatech.com/PLF2000/) is a low-cost liquid flow 
 - Use with 1/4" ID tubing
 - 5V Power supply
 - I2C digital output
+- 5ms response time
 
-It has a 5ms response rate and should be ideal for use in espresso machine flow rate measurement. 
+These specs should be ideal for use in espresso machine flow profiling. 
 
-To minimize the difficulty / invasiveness of install a flow sensor, COM-GND is attempting to install it on the inflow tube of the machine. This should require minimal modification. 
+To minimize the difficulty / invasiveness of installing a flow sensor, COM-GND is attempting to install it on the inflow tube of the machine. This should require minimal modification. 
 
 ## Pulsation Dampening
 
