@@ -24,6 +24,9 @@ There is another type of damper call a "discharge tube" that uses a simple tube 
 
 A length of soft silicone tube between the sensor and the pump will act as a simple damper. Combining it with a flow restrictor will help ensure that the max rate of the sensor is not exceeded. 
 
+> In → Sensor → [Restrictor] → Damping Tube → Pump
+
+
 If that does not sufficiently reduce the pulsation, and simple damper reservoir made from a Bulb dropper will be tested as well. 
 
 **Flow Restrictors**
