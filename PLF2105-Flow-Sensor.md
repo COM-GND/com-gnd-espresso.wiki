@@ -20,7 +20,7 @@ This is a known limitation with flow sensing and the common solution is to add a
 
 There are some existing dampers designed for Ulka pumps (e.g. [one made for Quick Mill machines](https://www.chriscoffee.com/products/pulsor-for-qm67). However, these are designed to be attached to the outflow of the pump and make the installation very complicated. 
 
-There is another type of damper call a "discharge tube" that uses a simple tube and flow restrictor arrangement (such as this one [recommended](https://www.chriscoffee.com/products/pulsor-for-qm67)). The advantage being that this can be installed inline with the flow sensor. [This page](https://www.masterflex.com/tech-article/reducing-pulsation) also offers some guidance to the construction.
+There is another type of damper call a "discharge tube" that uses a simple tube and flow restrictor arrangement (such as [this one](https://www.chriscoffee.com/products/pulsor-for-qm67)). The advantage being that this can be installed inline with the flow sensor. [This page](https://www.masterflex.com/tech-article/reducing-pulsation) also offers some guidance to the construction.
 
 A length of soft silicone tube between the sensor and the pump will act as a simple damper. Combining it with a flow restrictor will help ensure that the max rate of the sensor is not exceeded. 
 
